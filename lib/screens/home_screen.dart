@@ -54,7 +54,7 @@ class _HomeScreenState extends State<HomeScreen> {
         final items = store.countdowns;
         return UiScaffold(
           appBar: UiAppBar(
-            title: 'Countdown',
+            title: 'Milestone',
             actions: [
               UiIconButton(
                 Icons.settings_rounded,

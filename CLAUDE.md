@@ -1,4 +1,4 @@
-# Countdown (package: countdown / com.itsash.countdown)
+# Milestone (package: countdown / com.itsash.countdown)
 
 Offline countdowns to events that matter, with home-screen widgets and notifications.
 Flutter is the UI; native Kotlin owns the stored data and everything that runs with the
@@ -61,9 +61,9 @@ Palette colors are stored as an index; `Calc.color` repeats the theme's `chart` 
 
 ## Release (Ash Store)
 
-- `store.json` (id `countdown`, repo its-ash/countdown), `store.mk`, `index.html` + `CNAME`
-  (`countdown.itsash.in`). See `../ash-store/store-kit/STORE.md`.
+- `store.json` (id `countdown`, repo its-ash/milestone), `store.mk`, `index.html` + `CNAME`
+  (`milestone.itsash.in`). See `../ash-store/store-kit/STORE.md`.
 - `make deploy` = bump version → build → commit, tag `vX.Y.Z`, push → GitHub release with
-  `countdown.apk` → topics, homepage, Pages. Never create releases, tags or asset names by hand.
+  `milestone.apk` → topics, homepage, Pages. Never create releases, tags or asset names by hand.
 - Do not edit `store.mk` here. Edit `../ash-store/store-kit/store.mk`, then run
   `make store-sync` at the workspace root.
