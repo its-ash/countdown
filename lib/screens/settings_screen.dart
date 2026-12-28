@@ -72,7 +72,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
             ),
           ),
           const UiAppearanceSection(),
-          const UiUpdateSection(storeId: 'milestone'),
+          const UiUpdateSection(storeId: 'countdown'),
         ],
       ),
     );

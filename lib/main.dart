@@ -17,7 +17,7 @@ class CountdownApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return UiApp(
-      title: 'Milestone',
+      title: 'Countdown',
       home: HomeScreen(store: store),
     );
   }

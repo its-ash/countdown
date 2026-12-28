@@ -54,7 +54,7 @@ class _DetailScreenState extends State<DetailScreen> {
       listenable: widget.store,
       builder: (context, _) {
         final event = widget.store.byId(widget.id);
-        if (event == null) return const UiScaffold(appBar: UiAppBar(title: 'Milestone'), body: SizedBox.shrink());
+        if (event == null) return const UiScaffold(appBar: UiAppBar(title: 'Countdown'), body: SizedBox.shrink());
         final c = Countdown.of(event, widget.store.now);
         final color = eventColor(context, event.color);
         final colors = context.colors;
@@ -66,7 +66,7 @@ class _DetailScreenState extends State<DetailScreen> {
             : 'Time left';
         return UiScaffold(
           appBar: UiAppBar(
-            title: 'Milestone',
+            title: 'Countdown',
             actions: [
               UiIconButton(
                 Icons.edit_rounded,

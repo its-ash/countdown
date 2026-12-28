@@ -1,8 +1,8 @@
-# Milestone
+# Countdown
 
 Count down to birthdays, trips and big days. Days left on your home screen.
 
-**[Website](https://milestone.itsash.in)** · **[Download APK](https://github.com/its-ash/milestone/releases/latest/download/milestone.apk)** · Get it in **[Ash Store](https://store.itsash.in)**
+**[Website](https://countdown.itsash.in)** · **[Download APK](https://github.com/its-ash/countdown/releases/latest/download/countdown.apk)** · Get it in **[Ash Store](https://store.itsash.in)**
 
 ## Features
 
@@ -20,8 +20,8 @@ Count down to birthdays, trips and big days. Days left on your home screen.
 
 ## Install
 
-- **Ash Store**: install [Ash Store](https://store.itsash.in) once, then install and update Milestone from it.
-- **APK**: download the [latest APK](https://github.com/its-ash/milestone/releases/latest/download/milestone.apk) on your phone and open it. Allow your browser to install unknown apps if Android asks.
+- **Ash Store**: install [Ash Store](https://store.itsash.in) once, then install and update Countdown from it.
+- **APK**: download the [latest APK](https://github.com/its-ash/countdown/releases/latest/download/countdown.apk) on your phone and open it. Allow your browser to install unknown apps if Android asks.
 
 Requires Android 8.0 (API 26) or later. Allow notifications when Android asks. Add the
 widgets from your home screen's widget list.
@@ -41,7 +41,7 @@ make deploy  # bump version, build, tag, push, GitHub release (see store.mk)
 
 `make deploy` follows the Ash Store kit (`store.mk`, `store.json`): it bumps the
 version in `pubspec.yaml`, builds, commits, tags `vX.Y.Z`, pushes, and publishes
-a GitHub release with `milestone.apk`. Ash Store and the website pick up the new
+a GitHub release with `countdown.apk`. Ash Store and the website pick up the new
 version from that release.
 
 ## Project layout
